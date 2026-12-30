@@ -1,0 +1,14 @@
+{
+  "ConvNet V2": {
+    "accuracy": 96.0,
+    "precision": 96.19,
+    "recall": 96.0,
+    "f1_score": 95.99
+  },
+  "ResNet50": {
+    "accuracy": null,
+    "precision": null,
+    "recall": null,
+    "f1_score": null
+  }
+}
